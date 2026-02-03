@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Slideshow -->
+  <div class="slideshow" id="slideshow">
+    <!-- Images will be injected by JS or CSS -->
+  </div>
+
+  <!-- Overlay for better text readability -->
+  <div class="overlay"></div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="music/cinnamon.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- SECTIONS -->
+  <main>
+    <!-- SECTION 1: HOME -->
+    <section id="home" class="active-section">
+      <div class="card glass">
+        <h1 id="typewriter"></h1>
+        <p>I made something special just for you…</p>
+        <button id="startBtn">Open My Heart 💌</button>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MEMORIES -->
+    <section id="memories">
+      <div class="container glass fade-in">
+        <h2 class="title">Our Beautiful Memories 🌷</h2>
+
+        <div class="gallery">
+          <img src="images/us1.png" alt="Us 1">
+          <img src="images/us2.jpg" alt="Us 2">
+          <img src="images/us3.jpg" alt="Us 3">
+        </div>
+
+        <p class="soft-text">Tap the heart 💖</p>
+        <div class="heart-btn" onclick="revealLove()">❤️</div>
+        <p id="secret" class="secret-text">I love you more than words can say.</p>
+
+        <button class="next-btn" onclick="navigateTo('letter')">Read My Letter 💌</button>
+      </div>
+    </section>
+
+    <!-- SECTION 3: LETTER -->
+    <section id="letter">
+      <div class="letter-card glass fade-in">
+        <h2>My Love,</h2>
+        <p id="letterText"></p>
+        <p class="signature">Always yours ❤️</p>
+
+        <button class="next-btn" onclick="navigateTo('future')">One last thing →</button>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FUTURE -->
+    <section id="future">
+      <div class="hero-card glass fade-in">
+        <h1>My Valentine 💍</h1>
+        <p id="countdown"></p>
+        <p class="subtitle">Today. Tomorrow. Always.</p>
+
+        <!-- Surprise Element -->
+        <div class="surprise-box" onclick="alert('🎁 Surprise! I booked us a dinner date!')">
+          <div class="gift-icon">🎁</div>
+          <p class="surprise-text">One more surprise...</p>
+          <p class="surprise-subtext">(Tap to reveal)</p>
+        </div>
+
+        <button class="next-btn" onclick="navigateTo('home')">Back to Start ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
